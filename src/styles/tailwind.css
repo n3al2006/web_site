@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Utilidades personalizadas */
+.btn {
+  @apply inline-block px-4 py-2 rounded-lg border border-gray-300 bg-white text-gray-900 no-underline;
+}
+.btn.primary {
+  @apply bg-primary text-white border-primary;
+}
+.btn.outline {
+  @apply bg-transparent text-primary border-primary;
+}

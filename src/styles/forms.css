@@ -1,0 +1,41 @@
+.form {
+  display: grid;
+  gap: 12px;
+  max-width: 520px;
+}
+
+.campo {
+  display: grid;
+  gap: 6px;
+}
+
+.campo label {
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+}
+
+.campo textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.acciones-form {
+  display: flex;
+  gap: 10px;
+}
+
+.acciones-form .btn {
+  min-width: 160px;
+}
+

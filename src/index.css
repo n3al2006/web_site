@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Montserrat', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  color: #d1d5db; /* text-gray-300 */
+  background-color: #080808; /* bg-obsidian */
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: block;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #080808;
+  overflow-x: hidden;
+}
+
+/* Custom Styles for Candle Flame */
+.candle-flame {
+    width: 15px;
+    height: 30px;
+    background: radial-gradient(ellipse at bottom, #fff 0%, #ffbb00 50%, #ff4d00 100%);
+    border-radius: 50% 50% 20% 20%;
+    filter: blur(1px);
+    box-shadow: 0 0 10px #ffbb00, 0 0 20px #ff4d00, 0 0 40px #ff4d00;
+    transform-origin: bottom center;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.candle.lit .candle-flame {
+    opacity: 1;
+    animation: flicker 0.1s infinite alternate; /* Fast flicker for realism */
+}
+
+.candle.lit .candle-glow {
+    opacity: 0.4;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #080808;
+}
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #C5A059;
+}
+
+.glass-panel {
+    background: rgba(18, 18, 18, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Parallax Container */
+.parallax-bg {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.title-h2 {
+    font-family: 'Cinzel', serif;
+}
+
+/* Animations that might be missing from Tailwind build */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes flicker {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.8; transform: scale(0.98); }
+    25% { opacity: 0.9; transform: skewX(1deg); }
+    75% { opacity: 0.9; transform: skewX(-1deg); }
+}
+
+.animate-flicker {
+    animation: flicker 3s infinite alternate;
+}

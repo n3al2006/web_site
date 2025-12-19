@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap');
+
+.hero {
+  padding: 96px 0;
+  text-align: center;
+}
+
+.hero .container {
+  max-width: 1200px;
+}
+
+.hero h1 {
+  font-family: 'Cinzel', serif;
+  font-size: 48px;
+  margin: 0 0 12px;
+}
+
+.hero p {
+  color: var(--color-muted);
+  font-size: 20px;
+  margin: 0;
+}
+
+.acciones {
+  margin-top: 24px;
+  display: inline-flex;
+  gap: 12px;
+}
+
+/* Santuario hero */
+.hero-santuario {
+  position: relative;
+  padding: 80px 0 120px;
+  background-image: url("https://cdn-imgix.headout.com/media/images/b1b51e3287625d58074ec2237a49e0cb-St.%20Peter's%20Basilica%204.jpg?auto=format&w=1200&q=85&fit=crop");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #fff;
+}
+.hero-santuario .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.6));
+  z-index: 1;
+}
+.hero-santuario .hero-content {
+  position: relative;
+  z-index: 10;
+}
+.hero-santuario .etiqueta {
+  display: inline-block;
+  padding: 8px 14px;
+  border: 2px solid rgba(250, 248, 244, 0.76);
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(2px);
+  color: #d4af37;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(221, 211, 211, 0.3);
+}
+.hero-santuario .hero-titulo {
+  font-size: 44px;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+.hero-santuario .hero-destacado {
+  color: #d4af37;
+  font-style: italic;
+}
+.hero-santuario .hero-frase {
+  color: #e5e7eb;
+  max-width: 760px;
+  margin: 0 auto 22px;
+  font-size: 18px;
+}
+.hero-santuario .borde-suave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(to top, var(--color-bg), transparent);
+}
+
+.pilares-seccion {
+  padding: 60px 0;
+  background: #fdfbf7;
+}
+.pilares-titulo {
+  text-align: center;
+  font-size: 30px;
+  margin: 0 0 12px;
+  color: #1e3a8a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 12px 0 24px;
+  gap: 12px;
+}
+.ornament-divider::before,
+.ornament-divider::after {
+  content: "";
+  height: 2px;
+  background-color: #d4af37;
+  flex-grow: 1;
+  max-width: 160px;
+}
+.ornament-icon {
+  color: #d4af37;
+  font-size: 18px;
+}
+.pilares-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+.pilar {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+.pilar h3 {
+  margin: 10px 0 8px;
+  text-transform: uppercase;
+  font-family: 'Cinzel', serif;
+  color: #1e3a8a;
+}
+.pilar p {
+  color: var(--color-muted);
+}
+.pilar-img {
+  height: 160px;
+  border-radius: 8px;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.reflexion-section {
+  background: #3f3f3f;
+  color: #fff;
+  padding: 64px 0;
+}
+.reflexion-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+.reflexion-label {
+  display: inline-block;
+  border-bottom: 2px solid #d4af37;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+  color: #d4af37;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+.reflexion-title {
+  font-family: 'Cinzel', serif;
+  font-size: 44px;
+  line-height: 1.15;
+}
+.reflexion-title .destacado {
+  color: #d4af37;
+  font-style: italic;
+}
+.reflexion-text {
+  color: #e5e7eb;
+  font-size: 18px;
+  margin-top: 12px;
+}
+.reflexion-quote {
+  border-left: 4px solid #d4af37;
+  padding-left: 16px;
+  font-style: italic;
+  font-size: 20px;
+  color: #e5e7eb;
+  margin: 24px 0;
+}
+.oracion-arch {
+  width: 100%;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: 0;
+  border: 1px solid rgba(255,255,255,.15);
+  backdrop-filter: blur(2px);
+  background: rgba(255,255,255,.06);
+  border-top-left-radius: 9999px;
+  border-top-right-radius: 9999px;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+  text-align: center;
+  padding: 24px 24px 28px;
+}
+.oracion-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 10px;
+  border-radius: 9999px;
+  background: rgba(212,175,55,.15);
+  color: #d4af37;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+.oracion-title {
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  font-size: 24px;
+}
+.oracion-text {
+  color: #ddd;
+  margin-top: 12px;
+}
+.oracion-link {
+  color: #d4af37;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+}
+/* Hero banner blog */
+.banner-aurora {
+  position: relative;
+  height: 480px;
+  min-height: 480px;
+  background: radial-gradient(1200px 400px at 20% 0%, rgba(212,175,55,0.25), transparent),
+              radial-gradient(900px 300px at 80% 10%, rgba(30,58,138,0.25), transparent),
+              linear-gradient(135deg, #0b1020 0%, #132041 50%, #0b1020 100%);
+  animation: auroraShift 12s ease-in-out infinite alternate;
+  
+}
+
+@keyframes auroraShift {
+  0%   { background-position: 0% 0%, 0% 0%, 0% 0%; }
+  50%  { background-position: 25% 10%, 75% 20%, 50% 50%; }
+  100% { background-position: 50% 20%, 100% 30%, 100% 100%; }
+}
+.particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.particle {
+  position: absolute;
+  border-radius: 9999px;
+  animation-name: floatParticle;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+  opacity: 0;
+}
+@keyframes floatParticle {
+  0% { transform: translate(0, 0) scale(1); opacity: 0; }
+  10% { opacity: .9 }
+  50% { transform: translate(var(--driftX, 0px), -80px) scale(1.1); opacity: .8 }
+  100% { transform: translate(var(--driftX, 0px), -160px) scale(1.2); opacity: 0 }
+}
+
+.banner-wave {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 120px;
+  z-index: 9;
+  background-repeat: repeat-x;
+  background-size: 1200px 120px;
+  filter: drop-shadow(0 -8px 12px rgba(255,255,255,0.7));
+  animation: waveSlide 14s linear infinite;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120'><path d='M0,0 C150,60 350,60 600,0 C850,-60 1050,-60 1200,0 L1200,120 L0,120 Z' fill='%23fdfbf7'/></svg>");
+}
+.banner-wave.wave2 {
+  height: 140px;
+  opacity: .7;
+  animation-duration: 22s;
+  filter: drop-shadow(0 -10px 14px rgba(255,255,255,0.6));
+  background-size: 1200px 140px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 140'><path d='M0,0 C200,70 400,70 600,0 C800,-70 1000,-70 1200,0 L1200,140 L0,140 Z' fill='%23fdfbf7'/></svg>");
+}
+@keyframes waveSlide {
+  0% { background-position-x: 0; }
+  100% { background-position-x: -1200px; }
+}
+.banner-canvas {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 150px;
+}
